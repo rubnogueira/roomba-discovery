@@ -1,0 +1,16 @@
+{
+  "name": "roombatest",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm run start:node",
+    "start:node": "tsx index.ts",
+    "start:bun": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^18.19.124",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
